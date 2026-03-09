@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fintrack</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Fintrack</h1>
+    </header>
+
+    <main>
+        <section class="painel-controle">
+            <h2>Dashboard</h2>
+            <div class="summary">
+                
+                <div class="card">
+                    <h3 class="income">Receitas Mensais</h3>
+                    <p id="income">R$ 0,00</p>
+                </div>
+                <div class="card">
+                    <h3 class="expense">Despesas Mensais</h3>
+                    <p id="expense">R$ 0,00</p>
+                </div>
+                <div class="card">
+                    <h3 class="balance">Saldo Atual</h3>
+                    <p id="balance">R$ 0,00</p>
+                </div>
+            </div>
+        </section>
+        <section class="form">
+            <h2>Nova transação</h2>
+            <form id="transaction-form">
+                <input type="text" id="description" placeholder="Descrição" required>
+                <input type="number" id="amount" placeholder="Valor" required step="0.01" min="0" >
+                <select id="type" required>
+                    <option value="income">Receita</option>
+                    <option value="expense">Despesa</option>
+                </select>
+                <button type="submit">Adicionar</button>
+            </form>
+        </section>
+        <section class="transactions">
+            <h2>Transações Recentes</h2>
+            <ul id="transaction-list">
+                <!-- Transações serão listadas aqui -->
+            </ul>
+        </section>
+    </main>
+    <script type="module" src="./assets/js/app.js"></script>
+
+</body>
+
+</html>
