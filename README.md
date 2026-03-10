@@ -1,5 +1,10 @@
-# Fintrack
+# 💰 Fintrack
 
+Aplicação web para controle simples de finanças pessoais, permitindo registrar receitas e despesas, visualizar o saldo atual e acompanhar as transações em um dashboard interativo.
+
+O objetivo do projeto é demonstrar boas práticas de desenvolvimento front-end utilizando **JavaScript puro**, organização modular de código e manipulação eficiente do DOM.
+
+---
 
 ## 🛠 Tecnologias utilizadas
 
@@ -10,12 +15,16 @@
 
 ## 🎯 Funcionalidades
 
-- Dashboard com resumo de receitas, despesas e saldo
-- Adição de transações (receitas/despesas) via formulário
-- Listagem dinâmica de transações com opções para editar ou excluir
-- Armazenamento no `localStorage` (persistência básica)
-- Layout responsivo que se adapta a desktops, tablets e smartphones
+- 📊 Dashboard com resumo de **receitas, despesas e saldo**
+- ➕ Adição de transações via formulário
+- ✏️ Edição de transações existentes
+- 🗑 Remoção de transações com confirmação
+- 📋 Listagem dinâmica das transações
+- 💾 Persistência de dados utilizando `localStorage`
+- 📱 Layout responsivo para **desktop, tablet e mobile**
+- 📈 Visualização gráfica das finanças
 
+---
 ## 📁 Estrutura de arquivos
 
 ```
@@ -41,15 +50,23 @@ assets/
 - Uso de CSS responsivo para dispositivos variados
 - Organização modular do código JavaScript
 - Manipulação de DOM e armazenamento local
+- Implementação de CRUD completo no front-end
+- 
 - Habilidades de debug e empacotamento mínimo
 
 ## 🧩 Próximos passos ( ideias de melhorias )
 
-- Adicionar gráficos com bibliotecas (Chart.js, D3)
-- Implementar autenticação básica com Firebase ou similar
-- Refatorar para React/Vue para demonstrar frameworks
-- Publicar versão online usando GitHub Pages ou Netlify
+- Filtros de transações (receitas/despesas)
+-Agrupamento de transações por categoria
+-Exportação de dados (CSV ou Json)
+-Autenticação com Firebase
+-Versão mobile-first aprimorada
+-Migração para framework (React)
 
 ---
+👩‍💻 Autora
 
-Este projeto foi desenvolvido por **Nataly** como parte de um portfólio de estágio. Fique à vontade para clonar, navegar no código e entrar em contato para oportunidades.
+Projeto desenvolvido por Nataly Leite Ribeiro.
+
+📫 Aberta a oportunidades de estágio e colaboração em projetos.
+

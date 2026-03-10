@@ -201,11 +201,11 @@ section {
 }
 /* Status colors */
 .income, .positive {
-  color: #2ecc71;
+  color: #19743f;
 }
 
 .expense, .negative {
-  color: #e74c3c;
+  color: #8f3026;
 }
 
 /* Buttons */
